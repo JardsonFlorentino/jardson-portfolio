@@ -109,10 +109,10 @@ export const SYSTEMS: Project[] = [
     tier: 'system',
     status: 'production',
     year: 2024,
-    name: 'ControleJá',
+    name: 'ControleFin',
     stack: ['React', 'TypeScript', 'Tailwind', 'Node.js', 'MongoDB', 'JWT'],
-    image: '/images/projects/controleja.webp',
-    links: [{ label: 'live', href: 'https://controleja.jardsonflorentino.com.br/' }],
+    image: '/images/projects/controlefin.webp',
+    links: [{ label: 'live', href: 'https://controlefin.jardsonflorentino.com.br/' }],
     hasCaseStudy: false,
   },
 ];
