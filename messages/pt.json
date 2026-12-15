@@ -52,6 +52,7 @@
     "calculadora-alimentos_desc": "Plataforma clínica para nutricionistas e pacientes com substituição proporcional de alimentos e medidas caseiras. Unifica mais de 15.000 itens de quatro tabelas oficiais, com busca abaixo de 80ms, leitor de código de barras nativo e experiência PWA instalável offline.",
     "devburger_desc": "Aplicação completa de pedidos para hamburgueria: catálogo, carrinho, checkout e painel de acompanhamento. O estado do pedido é validado no servidor, não na tela — a interface pode ficar desatualizada, o pedido não pode entrar num estado impossível.",
     "controleja_desc": "Dashboard de controle financeiro pessoal com autenticação própria por JWT. O filtro por proprietário vive na consulta, não na interface: bug de tela nunca expõe lançamento de outra pessoa.",
+    "to-de-ferias_desc": "Site institucional para agência de passeios turísticos em Maragogi (AL), com foco na apresentação de roteiros de lancha e buggy, consulta à tábua de marés e agendamentos via WhatsApp.",
     "meu-caribe_desc": "Site institucional para estabelecimento de turismo em Maragogi.",
     "clinica-vellys_desc": "Site de clínica de estética com foco em agendamento e apresentação de serviços.",
     "nutricionista_desc": "Landing page focada em conversão para agendamento via WhatsApp.",

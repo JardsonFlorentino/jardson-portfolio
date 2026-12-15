@@ -93,6 +93,7 @@ export function ClientWorkList({ projects }: { projects: Project[] }) {
                 placeholder={BLUR[p.id] ? 'blur' : 'empty'}
                 blurDataURL={BLUR[p.id]}
                 className="object-cover"
+                style={p.imagePosition ? { objectPosition: p.imagePosition } : undefined}
               />
             )}
           </div>
@@ -128,6 +129,7 @@ export function ClientWorkList({ projects }: { projects: Project[] }) {
                     placeholder={BLUR[project.id] ? 'blur' : 'empty'}
                     blurDataURL={BLUR[project.id]}
                     className="object-cover"
+                    style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
                   />
                 </span>
               )}

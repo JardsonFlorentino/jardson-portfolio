@@ -97,6 +97,7 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
               project.imageFit === 'contain' ? 'object-contain p-3' : 'object-cover',
               'transition-transform duration-slow ease-out-quart group-hover:scale-[1.03]',
             )}
+            style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
           />
           <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-surface to-transparent" />
           <StatusBadge />

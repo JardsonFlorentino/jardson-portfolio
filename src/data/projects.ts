@@ -30,6 +30,8 @@ export interface Project {
   image?: string;
   /** Ajuste de enquadramento para imagens que não devem ser cortadas */
   imageFit?: 'cover' | 'contain';
+  /** Posição do corte quando imageFit é 'cover' (ex.: '50% 22%' para mockups verticais) */
+  imagePosition?: string;
   /** Reduz a altura da imagem quando o card ocupa toda a largura */
   featuredImageSize?: 'default' | 'compact';
   /** Link opcional para um case study em PDF */
@@ -138,6 +140,18 @@ export const CONTEST: Project[] = [
  */
 export const CLIENT_WORK: Project[] = [
   {
+    id: 'to-de-ferias',
+    tier: 'client',
+    status: 'production',
+    year: 2026,
+    name: 'Tô de Férias Turismo Maragogi',
+    stack: ['React 19', 'TypeScript', 'Tailwind CSS', 'Vite', 'React Router', 'Lucide React'],
+    image: '/images/projects/to-de-ferias.webp',
+    imagePosition: '50% 22%',
+    links: [{ label: 'live', href: 'https://www.todeferiasturismomaragogi.com.br/' }],
+    hasCaseStudy: false,
+  },
+  {
     id: 'meu-caribe',
     tier: 'client',
     status: 'production',
@@ -145,6 +159,7 @@ export const CLIENT_WORK: Project[] = [
     name: 'Meu Caribe Maragogi',
     stack: ['HTML', 'CSS', 'JavaScript'],
     image: '/images/projects/meu-caribe.webp',
+    imagePosition: '50% 22%',
     links: [{ label: 'live', href: 'https://meucaribemaragogi.com.br/' }],
     hasCaseStudy: false,
   },
