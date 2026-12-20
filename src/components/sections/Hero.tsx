@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Download } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
 import { Atmosphere } from '@/components/ui/Atmosphere';
@@ -114,6 +114,20 @@ export function Hero() {
                     aria-hidden="true"
                   />
                 </MagneticLink>
+                <a
+                  href="/docs/jardson-florentino-cv.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex h-12 items-center gap-2 rounded-full border border-line px-6 text-sm text-fg-dim transition-colors duration-fast hover:border-accent/50 hover:text-fg"
+                >
+                  <Download
+                    size={15}
+                    strokeWidth={1.75}
+                    className="transition-transform duration-fast group-hover:translate-y-0.5"
+                    aria-hidden="true"
+                  />
+                  {t('cta_cv')}
+                </a>
               </div>
 
               {/* Índice em faixa horizontal — só abaixo de lg.

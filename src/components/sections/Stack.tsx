@@ -43,10 +43,10 @@ const LAYERS: Layer[] = [
     id: 'interface',
     tools: ['html5', 'css', 'javascript', 'typescript', 'react', 'nextdotjs', 'tailwindcss', 'figma'],
   },
-  { id: 'api', tools: ['nodedotjs', 'express', 'prisma', 'jsonwebtokens'] },
-  { id: 'data', tools: ['postgresql', 'mongodb'] },
+  { id: 'api', tools: ['nodedotjs', 'fastify', 'express', 'prisma', 'jsonwebtokens'] },
+  { id: 'data', tools: ['postgresql', 'redis', 'mongodb'] },
   { id: 'automation', tools: ['whatsapp', 'n8n'], edge: true },
-  { id: 'infra', tools: ['docker', 'vercel', 'git', 'github'] },
+  { id: 'infra', tools: ['playwright', 'docker', 'linux', 'nginx', 'githubactions', 'vercel', 'git', 'github'] },
 ];
 
 export function Stack() {

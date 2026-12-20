@@ -65,17 +65,18 @@ export function Footer() {
     <footer className="relative mt-section border-t border-line">
       <Container>
         {/* ── 1. Wordmark + status ─────────────────── */}
-        <div className="flex flex-wrap items-end justify-between gap-6 pt-group">
-          <div className="flex items-end gap-6">
-            {/* Uma marca só, em todos os tamanhos. A variante em matriz de
-                pontos foi descartada: ela existia para compensar um símbolo
-                que morria em 16px, e o monograma JF não tem esse problema. */}
-            <Mark size={84} className="text-fg" decorative />
-            <p className="font-display text-display-lg leading-[0.9] text-fg">
-              Jardson
-              <br />
-              Florentino<span className="text-accent">.</span>
-            </p>
+        <div className="flex flex-wrap items-center justify-between gap-6 pt-group">
+          <div className="flex items-center gap-4 sm:gap-5">
+            <Mark size={46} className="text-fg" decorative />
+            <span aria-hidden="true" className="h-10 w-px shrink-0 bg-line-strong" />
+            <div className="flex flex-col gap-1.5">
+              <p className="font-display text-xl font-medium leading-none tracking-tight text-fg sm:text-3xl">
+                Jardson Florentino<span className="text-accent">.</span>
+              </p>
+              <p className="font-mono text-meta uppercase text-fg-dim">
+                {t('role')}
+              </p>
+            </div>
           </div>
           <p className="flex items-center gap-2.5 font-mono text-meta uppercase text-fg-muted">
             <span
