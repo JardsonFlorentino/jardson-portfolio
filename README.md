@@ -1,5 +1,7 @@
 # 🔵 Jardson Florentino — Portfólio Full-Stack
 
+![CI](https://github.com/JardsonFlorentino/jardson-portfolio/actions/workflows/ci.yml/badge.svg)
+
 ![Jardson Florentino](src/app/opengraph-image.png)
 
 Portfólio pessoal construído como **o primeiro case study do próprio portfólio**. 7 seções, matriz de pontos reativa em canvas, camada de atmosfera em CSS puro, bilíngue PT/EN e um orçamento de performance tratado como requisito, não como meta.
